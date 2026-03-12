@@ -1,0 +1,5 @@
+{
+  "name": "BankInsight AI Monitor",
+  "description": "AI-powered chatbot for monitoring bank performance across merchants, regions, and relationship managers with dynamic chart generation.",
+  "requestFramePermissions": []
+}
